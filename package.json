@@ -1,0 +1,12 @@
+{
+  "name": "caredesk-keygen",
+  "version": "1.0.0",
+  "description": "CareDesk License Key Generator — Private server by Shafic",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=16"
+  }
+}
